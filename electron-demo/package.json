@@ -1,0 +1,13 @@
+{
+  "name": "electron-demo",
+  "version": "1.0.0",
+  "description": "Учебный список задач на Electron: главный процесс, рендерер, IPC",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^45.0.0"
+  }
+}
